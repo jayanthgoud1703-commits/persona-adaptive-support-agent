@@ -1,0 +1,5 @@
+Billing disputes require manual review.
+
+Refund requests are handled by the billing department.
+
+Duplicate charges should be escalated.
